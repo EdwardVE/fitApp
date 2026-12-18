@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FitApp</title>
+<meta name="theme-color" content="#F2F2F7">
+<meta name="apple-mobile-web-app-title" content="FitApp">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icono-180.png">
+<link rel="icon" href="/icono-192.png">
+<link rel="stylesheet" href="/estilo.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-hoy" viewBox="0 0 24 24"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0z"/></symbol>
+<symbol id="i-med" viewBox="0 0 24 24"><path d="M4.5 12.5l8-8a4.9 4.9 0 0 1 7 7l-8 8a4.9 4.9 0 0 1-7-7zM8.5 8.5l7 7"/></symbol>
+<symbol id="i-his" viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 10h16M8 2v4M16 2v4M9 15l2 2l4-4"/></symbol>
+<symbol id="i-aju" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M17 7a2 2 0 1 1-4 0a2 2 0 0 1 4 0zM11 17a2 2 0 1 1-4 0a2 2 0 0 1 4 0z"/></symbol>
+<symbol id="i-ok" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0zM8.5 12l2.5 2.5l4.5-5"/></symbol>
+<symbol id="i-om" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0a9 9 0 0 1 18 0zM8.5 12h7"/></symbol>
+<symbol id="i-des" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M6 10a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2.2 2.2 0 0 0 4 0"/></symbol>
+<symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></symbol>
+<symbol id="i-sol" viewBox="0 0 24 24"><path d="M16 12a4 4 0 1 1-8 0a4 4 0 0 1 8 0zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M5 19l1.500-1.500M17.500 6.500L19 5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+</defs></svg>
+<header><h1 id="titulo">Hoy</h1><button id="tema" class="chip"></button></header>
+<main>
+<section id="v-hoy"><div id="aviso"></div>
+<div class="tarjeta escena"><svg id="fita" class="espera" width="100%" viewBox="0 0 380 340" role="img" style="display:block"><title id="fita-t">Fita</title><desc>Fita frente a La Ermita, el Cerro de las Tres Cruces y Cristo Rey, en Cali</desc>
+<rect width="380" height="340" style="fill:var(--sky)"/><circle cx="262" cy="48" r="20" style="fill:var(--sun)"/>
+<path d="M30 40h3v3h-3zM112 30h3v3h-3zM152 62h3v3h-3zM228 22h3v3h-3zM300 30h3v3h-3zM352 62h3v3h-3zM180 28h2v2h-2z" fill="#fff" style="opacity:var(--night)"/>
+<path d="M0 190Q60 130 110 150Q160 98 200 112Q240 122 268 164Q320 130 380 160V340H0Z" style="fill:var(--far)"/>
+<g style="stroke:var(--stone)" stroke-width="5" stroke-linecap="square"><path d="M196 110V62M183 76H209"/><path d="M168 116V78M158 89H178M224 118V80M214 91H234" stroke-width="4"/></g>
+<path d="M220 250Q280 148 330 150Q360 152 380 176V340H220Z" style="fill:var(--hill)"/>
+<g style="fill:var(--stone)"><path d="M318 138H342L346 152H314Z" style="fill:var(--shade)"/><path d="M323 138L326 100Q330 95 334 100L337 138Z"/><path d="M326 98L298 96V103L324 110H336L362 103V96L334 98Z"/><circle cx="330" cy="89" r="6.5"/></g>
+<path d="M328 112L326 137M332 112L334 137" style="stroke:var(--shade)" stroke-width="1.5"/>
+<path d="M0 238Q60 206 130 232Q250 262 380 226V340H0Z" style="fill:var(--near)"/>
+<g><path d="M10 176H114V270H10Z" style="fill:var(--wall)"/>
+<path d="M44 132H80V270H44Z" style="fill:var(--wall)"/><path d="M42 134L62 66L82 134Z" style="fill:var(--roof)"/><path d="M62 66V48M56 54H68" style="stroke:var(--stone)" stroke-width="3"/>
+<path d="M10 178L21 130L32 178ZM92 178L103 130L114 178Z" style="fill:var(--roof)"/><path d="M21 130V120M17 124H25M103 130V120M99 124H107" style="stroke:var(--stone)" stroke-width="2"/>
+<path d="M32 178L38 150L44 178ZM80 178L86 150L92 178ZM42 134L45 114L48 134ZM76 134L79 114L82 134Z" style="fill:var(--shade)"/>
+<path d="M44 132H80V137H44ZM10 176H44V181H10ZM80 176H114V181H80ZM10 222H114V226H10ZM43 181H46V270H43ZM78 181H81V270H78Z" style="fill:var(--shade)"/>
+<path d="M54 172V154Q62 138 70 154V172ZM15 214V198Q21 186 27 198V214ZM97 214V198Q103 186 109 198V214Z" style="fill:var(--win)"/><circle cx="62" cy="200" r="11" style="fill:var(--win)"/><path d="M62 189V211M51 200H73M54 192L70 208M70 192L54 208" style="stroke:var(--wall)" stroke-width="1.8"/>
+<path d="M51 270V246Q62 226 73 246V270ZM15 270V250Q22 236 29 250V270ZM95 270V250Q102 236 109 250V270Z" style="fill:var(--roof)"/></g>
+<path d="M0 268H380V340H0Z" style="fill:var(--floor)"/>
+<path d="M352 270Q350 236 356 212" fill="none" stroke="#7A5233" stroke-width="6"/><path d="M356 212Q334 196 322 216Q340 208 356 212Q338 214 334 234Q344 218 356 212Q362 220 362 238Q370 220 356 212Q372 206 380 216Q374 194 356 212Q350 192 336 190Q350 198 356 212" fill="#2C7A4B"/>
+<g transform="translate(46 138) scale(.8)"><ellipse cx="190" cy="236" rx="96" ry="10" fill="#1B1214" opacity=".22"/>
+<g class="all"><g class="tail"><path d="M230 210Q268 206 266 170" fill="none" style="stroke:var(--rim)" stroke-width="14" stroke-linecap="round"/><path d="M230 210Q268 206 266 170" fill="none" stroke="#2B2527" stroke-width="10" stroke-linecap="round"/></g>
+<g fill="#2B2527" style="stroke:var(--rim)" stroke-width="2"><path d="M156 168Q138 236 152 236H228Q242 236 224 168Z"/>
+<g class="earL"><path d="M136 108Q92 66 100 18Q148 24 174 78Z"/><path d="M138 92Q110 62 111 34Q140 42 160 78Z" fill="#C98A6B" stroke="none"/></g>
+<g class="earR"><path d="M244 108Q288 66 280 18Q232 24 206 78Z"/><path d="M242 92Q270 62 269 34Q240 42 220 78Z" fill="#C98A6B" stroke="none"/></g></g>
+<path d="M166 186Q176 206 188 192Q178 178 166 186ZM214 186Q204 206 192 192Q202 178 214 186Z" fill="#DE9A4C"/>
+<path d="M160 212Q170 204 180 212V238H160ZM200 212Q210 204 220 212V238H200Z" fill="#DE9A4C"/><ellipse cx="168" cy="235" rx="14" ry="7" fill="#DE9A4C"/><ellipse cx="212" cy="235" rx="14" ry="7" fill="#DE9A4C"/>
+<path d="M190 62C238 62 256 92 252 122C249 148 222 176 190 176C158 176 131 148 128 122C124 92 142 62 190 62Z" fill="#2B2527" style="stroke:var(--rim)" stroke-width="2"/>
+<path d="M190 124Q206 126 222 140Q240 142 240 148Q224 175 190 175Q156 175 140 148Q140 142 158 140Q174 126 190 124Z" fill="#DE9A4C"/>
+<path d="M162 172Q190 186 218 172L216 181Q190 194 164 181Z" fill="#D4537E"/><circle cx="190" cy="194" r="8" fill="#FAC775"/>
+<g class="f feliz espera dormida" fill="#DE9A4C"><ellipse cx="160" cy="91" rx="9" ry="6"/><ellipse cx="220" cy="91" rx="9" ry="6"/></g>
+<g class="f feliz"><path d="M143 121Q156 101 169 121M211 121Q224 101 237 121" fill="none" stroke="#FFE7C4" stroke-width="5" stroke-linecap="round"/><path d="M172 149Q190 156 208 149Q206 172 190 172Q174 172 172 149Z" fill="#6B2118"/><path d="M181 160Q190 154 199 160V170Q190 180 181 170Z" fill="#F58A98"/></g>
+<g class="f espera"><g fill="#FFF3DF"><circle cx="156" cy="117" r="16"/><circle cx="224" cy="117" r="16"/></g><g fill="#5A2E17"><circle cx="157" cy="117" r="13.5"/><circle cx="223" cy="117" r="13.5"/></g><g fill="#170D0B"><circle cx="157" cy="117" r="8"/><circle cx="223" cy="117" r="8"/></g><g fill="#fff"><circle cx="162" cy="111" r="4.5"/><circle cx="228" cy="111" r="4.5"/></g><path d="M190 146V153M179 155Q185 160 190 153Q195 160 201 155" fill="none" stroke="#2B1710" stroke-width="3" stroke-linecap="round"/></g>
+<g class="f brava"><g fill="#fff"><circle cx="156" cy="118" r="15"/><circle cx="224" cy="118" r="15"/></g><g fill="#170D0B"><circle cx="160" cy="120" r="7"/><circle cx="220" cy="120" r="7"/></g><path d="M132 98L176 117L176 98L140 84ZM248 98L204 117L204 98L240 84Z" fill="#2B2527"/><path d="M140 96L172 110M240 96L208 110" stroke="#DE9A4C" stroke-width="8" stroke-linecap="round"/><path d="M169 166Q168 149 190 149Q212 149 211 166Q190 159 169 166Z" fill="#6B2118"/><path d="M173 152L177 162L182 150ZM207 152L203 162L198 150Z" fill="#fff"/><path d="M272 128L288 122M272 144H289M108 128L92 122M108 144H91" stroke="#C62828" stroke-width="5" stroke-linecap="round"/></g>
+<g class="f dormida"><path d="M143 117Q156 128 169 117M211 117Q224 128 237 117" fill="none" stroke="#FFE7C4" stroke-width="4.5" stroke-linecap="round"/><path d="M182 155Q190 160 198 155" fill="none" stroke="#2B1710" stroke-width="3" stroke-linecap="round"/><path d="M276 30H292L276 48H292M300 6H312L300 20H312" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M179 134Q190 128 201 134Q199 146 190 147Q181 146 179 134Z" fill="#170D0B"/></g></g></svg>
+<div class="estado"><div class="fila"><h2 id="dice"></h2><span id="cuenta"></span></div><p id="detalle" aria-live="polite"></p></div></div>
+<div id="lista"></div></section>
+<section id="v-med" hidden></section><section id="v-his" hidden></section><section id="v-aju" hidden></section>
+</main>
+<nav aria-label="Secciones"><button data-v="hoy"><svg><use href="#i-hoy"/></svg>Hoy</button><button data-v="med"><svg><use href="#i-med"/></svg>Medicinas</button><button data-v="his"><svg><use href="#i-his"/></svg>Historial</button><button data-v="aju"><svg><use href="#i-aju"/></svg>Ajustes</button></nav>
+<dialog id="hoja"></dialog>
+</body>
+</html>
